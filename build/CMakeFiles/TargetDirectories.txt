@@ -1,0 +1,4 @@
+/Users/ersodhakimov/Downloads/uart-rpc/build/CMakeFiles/rpc_uart.dir
+/Users/ersodhakimov/Downloads/uart-rpc/build/CMakeFiles/rpc_demo.dir
+/Users/ersodhakimov/Downloads/uart-rpc/build/CMakeFiles/edit_cache.dir
+/Users/ersodhakimov/Downloads/uart-rpc/build/CMakeFiles/rebuild_cache.dir

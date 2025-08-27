@@ -1,0 +1,2 @@
+/usr/bin/ar qc librpc_uart.a CMakeFiles/rpc_uart.dir/src/crc16.c.o CMakeFiles/rpc_uart.dir/src/uart_hal_posix.c.o CMakeFiles/rpc_uart.dir/src/rpc_dl.c.o CMakeFiles/rpc_uart.dir/src/rpc_transport.c.o CMakeFiles/rpc_uart.dir/src/rpc_app.c.o CMakeFiles/rpc_uart.dir/src/os_posix.c.o CMakeFiles/rpc_uart.dir/src/os_freertos.c.o
+/usr/bin/ranlib librpc_uart.a
